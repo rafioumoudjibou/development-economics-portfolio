@@ -1,6 +1,8 @@
-# Rafiou Moudjibou | Études en économie du développement
+# Études en économie du développement
 
-Je suis en Magistère de développement économique et en Master 1 Économie du développement, parcours Analyse de projets, au CERDI (Université Clermont Auvergne). Ce portfolio réunit sept travaux collectifs de première année et une étude personnelle en économétrie. J’y présente les questions que nous avons posées, les données que nous avons travaillées et ce que les résultats permettent d’en tirer.
+Sept travaux collectifs du Magistère 1 au CERDI et une étude personnelle en économétrie. Chaque fiche présente la question étudiée, les données, la méthode et les résultats.
+
+[Retour au tableau des projets](https://github.com/rafioumoudjibou#mes-projets)
 
 Les [bases et le dictionnaire des variables](Donnees_et_variables.md) donnent les définitions et les unités. Les deux classeurs EViews contiennent également des commentaires sur les en-têtes et un onglet **Dictionnaire**. Le [guide des scripts](code/README.md) indique les fichiers nécessaires pour exécuter les analyses en R.
 

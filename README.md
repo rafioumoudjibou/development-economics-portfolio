@@ -1,46 +1,33 @@
-# development-economics-portfolio
-Portfolio de projets en économie du développement, économétrie appliquée et politiques publiques.
-# Moudjibou Rafiou
+# Rafiou Moudjibou | Portfolio en économie du développement
 
-Étudiant en **Master 1 d’économie du développement**, parcours Analyse de projets, et en deuxième année du **Magistère de développement économique** au **CERDI – Université Clermont Auvergne**.
+Étudiant au **CERDI (Université Clermont Auvergne)** en deuxième année du Magistère de développement économique et en Master 1 Économie du développement, parcours Analyse de projets. Je travaille sur la pauvreté, les inégalités et la croissance, avec un intérêt pour la recherche appliquée et l’évaluation de programmes en Afrique de l’Ouest.
 
-Mes travaux portent sur la croissance, les institutions, la gouvernance et la pauvreté. Je m’intéresse à l’économétrie appliquée, à l’analyse des politiques publiques et aux enjeux du développement durable, notamment en Afrique.
+## Projets à découvrir
 
-## Formation
+### Pauvreté monétaire au Nigeria
 
-- **2026–2027 — Master 1 d’économie du développement**, parcours Analyse de projets, Université Clermont Auvergne – CERDI.
-- **2025–2028 — Magistère de développement économique**, Université Clermont Auvergne – CERDI.
-- **2023 — Master 1 Finance**, Université Félix Houphouët-Boigny, Côte d’Ivoire.
-- **2021 — Licence Finance**, Université Félix Houphouët-Boigny, Côte d’Ivoire.
+**Comment la pauvreté évolue-t-elle selon les régions et les milieux de résidence entre 2010 et 2019 ?** Le rapport exploite quatre vagues de l’enquête GHS-Panel (LSMS-ISA). Sous R, le groupe a calculé les indices FGT et Watts et estimé leur précision avec le package `survey`, en tenant compte de la stratification et des pondérations dans l’analyse. [Lire le rapport](Pauvrete_monetaire_Nigeria_2010_2019.pdf)
 
-## Compétences
+### Croissance économique et pays voisins
 
-- **Économétrie :** modèles MCO et variables instrumentales (2SLS), tests de diagnostic et analyses de robustesse.
-- **Données :** construction, nettoyage, fusion et harmonisation de bases internationales et d’enquêtes auprès des ménages.
-- **Pauvreté :** indices FGT et Watts, intervalles de confiance, profils de pauvreté et dominance stochastique.
-- **Outils :** R, Stata, EViews, QGIS, Pack Office et VBA.
-- **Rédaction scientifique :** LaTeX.
-- **En cours d’apprentissage :** Python et SQL.
+**La croissance d’un pays est-elle liée à celle de ses voisins ?** À partir des données WDI et CEPII GeoDist, le groupe a construit un indicateur de croissance des pays voisins et estimé cette relation sur un échantillon de 131 pays, pour la période 1995-2024. Le rapport présente les spécifications économétriques et les tests de robustesse. [Lire le rapport](Croissance_economique_et_pays_voisins_1995_2024.pdf)
 
-## Travaux académiques
+### Inégalités sociales au Sénégal et en Côte d’Ivoire
 
-- **Fragmentation ethnolinguistique, gouvernance et croissance (2000–2023)** — Construction d’une base d’environ 120 économies et estimations MCO et 2SLS à partir des données WDI et WGI.
-- **Croissance économique et pays voisins (1995–2024)** — Analyse de 131 pays, avec construction d’un indicateur de croissance des pays voisins et tests de robustesse.
-- **Pauvreté et bien-être des ménages au Nigeria (2010–2019)** — Traitement sous R de données LSMS-ISA GHS-Panel : indices FGT et Watts, profils de pauvreté, dominance stochastique et tests de sensibilité.
-- **Dynamique démographique du Kenya (1950–2100)** — Analyse de la fécondité, de la mortalité et des scénarios démographiques.
-- **Simulation macroéconomique en France** — Modèle keynésien en économie ouverte et simulation d’un choc d’investissement public.
-- **Inégalités sociales au Sénégal et en Côte d’Ivoire** — Analyse comparative de la pauvreté, de l’emploi, de l’éducation et de l’accès aux services publics.
+**Comment les inégalités se manifestent-elles dans l’emploi, l’éducation et l’accès aux services publics ?** Le rapport compare les deux pays et met en regard les écarts de genre, la précarité du travail et les disparités territoriales. [Lire le rapport](Inegalites_sociales_Senegal_Cote_Ivoire.pdf)
 
-## Expériences
+## Autres rapports
 
-- **Chargé de suivi des activités et reporting**, Association MOSAÏC.
-- **Tuteur en mathématiques et statistiques**, Université Clermont Auvergne.
-- **Téléconseiller**, CROUS Clermont Auvergne.
+| Projet | Question ou méthode | PDF |
+| --- | --- | --- |
+| Économie de la famille et pauvreté au Nigeria | Sensibilité de la mesure de la pauvreté au choix de l’échelle d’équivalence et à la composition des ménages, sous R | [Rapport](Economie_familiale_et_pauvrete_Nigeria_2010_2019.pdf) |
+| Dynamique démographique du Kenya | Évolution de la fécondité et de la mortalité à partir des Enquêtes démographiques et de santé et des projections des Nations unies | [Rapport](Dynamique_demographique_Kenya_1950_2100.pdf) |
+| Simulation macroéconomique de la France | Analyse conjoncturelle et simulation d’un choc d’investissement public avec un modèle keynésien en économie ouverte | [Rapport](Simulation_macroeconomique_France_2024.pdf) |
 
-## Sources de données
+Ces six rapports sont des travaux collectifs réalisés au CERDI en 2025-2026. La page de garde de chaque PDF indique les coauteurs.
 
-WDI · WGI · CEPII GeoDist · LSMS-ISA GHS-Panel · Enquêtes démographiques et de santé · Projections des Nations Unies
+## Méthodes et expérience
 
----
-
-*Les travaux présentés sont des projets académiques.*
+- **Analyse de données** : enquêtes auprès des ménages sous R, économétrie appliquée sous Stata et EViews, préparation et harmonisation de bases.
+- **Suivi et rédaction** : suivi d’activités, préparation de comptes rendus et de supports de suivi au sein de l’association MOSAÏC.
+- **Restitution** : rédaction de rapports et présentation de résultats, tutorat universitaire en mathématiques et statistiques à l’Université Clermont Auvergne.

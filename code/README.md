@@ -1,0 +1,33 @@
+# Scripts R du portfolio
+
+Ces scripts ont été reconstruits à partir des méthodes décrites dans les rapports du CERDI. Ils se lancent depuis la racine du dépôt avec R et les packages suivants.
+
+```r
+install.packages(c("survey", "sandwich", "lmtest"))
+```
+
+## Pauvreté monétaire au Nigeria
+
+[Consulter le script R](pauvrete-nigeria.R) · [Lire le rapport](../Pauvrete_monetaire_Nigeria_2010_2019.pdf)
+
+Préparer un CSV harmonisé, avec une ligne par ménage et par vague et les colonnes `vague` (1 à 4), `menage_id`, `zone`, `milieu`, `totcons` (consommation annuelle du ménage en nairas courants), `taille_menage` et `poids_menage` (`hhweight` pour les vagues 1 à 3, `wt_wave4` pour la vague 4). Ajouter `psu` si les identifiants de grappe sont disponibles. Sans cette colonne, les écarts-types intègrent les strates et les poids uniquement.
+
+```sh
+Rscript code/pauvrete-nigeria.R menages.csv resultats_pauvrete.csv
+```
+
+Le CSV de sortie contient les indices nationaux FGT et Watts par vague, exprimés en proportions, leurs écarts-types et leurs intervalles de confiance à 95 %. Les profils par groupe et les tests de dominance nécessitent des traitements complémentaires.
+
+## Croissance économique et pays voisins
+
+[Consulter le script R](croissance-pays-voisins.R) · [Lire le rapport](../Croissance_economique_et_pays_voisins_1995_2024.pdf)
+
+Préparer un CSV avec une ligne par pays et les colonnes `iso3`, `pib_hab_1995`, `pib_hab_2024` (PIB réel par habitant dans la même unité), `invest`, `croissance_pop`, `niveau_secondaire`, `trade` et `gouver`. Utiliser les définitions du rapport pour les contrôles. Préparer un second CSV de frontières terrestres avec `iso_o` et `iso_d`. Si la colonne GeoDist `contig` est présente, seules les paires pour lesquelles elle vaut 1 sont retenues.
+
+```sh
+Rscript code/croissance-pays-voisins.R pays.csv frontieres.csv coefficients.csv
+```
+
+Le script calcule la croissance moyenne des voisins dont les données sont disponibles, puis estime le modèle principal avec écarts-types robustes HC0. Les indicatrices GNQ, GUY et VEN sont incluses si ces pays figurent dans l’échantillon d’estimation.
+
+Les données d’entrée doivent être préparées à partir des sources des rapports. La comparaison avec les tableaux publiés nécessite les bases harmonisées et les choix de traitement de l’analyse d’origine. Les quatre autres travaux du portfolio sont consultables en PDF.

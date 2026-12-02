@@ -1,38 +1,27 @@
-# Rafiou Moudjibou | Portfolio en économie du développement
+# Rafiou Moudjibou | Travaux du Magistère 1 au CERDI
 
-Étudiant au **CERDI (Université Clermont Auvergne)** en deuxième année du Magistère de développement économique et en Master 1 Économie du développement, parcours Analyse de projets. Je travaille sur la pauvreté, les inégalités et la croissance, avec un intérêt pour la recherche appliquée et l’évaluation de programmes en Afrique de l’Ouest.
+**Économie du développement · Économétrie appliquée · Analyse de projets**
 
-## Projets à découvrir
+Je poursuis le Magistère de développement économique et le Master 1 Économie du développement, parcours Analyse de projets, au CERDI (Université Clermont Auvergne). Ce dépôt rassemble les sept travaux de groupe réalisés pendant ma première année de Magistère, en 2025-2026. Ils couvrent l’analyse d’enquêtes, l’économétrie de la croissance, la conjoncture et l’étude des inégalités.
 
-### Pauvreté monétaire au Nigeria
+## Les sept travaux
 
-**Comment la pauvreté évolue-t-elle selon les régions et les milieux de résidence entre 2010 et 2019 ?** Le rapport exploite quatre vagues de l’enquête GHS-Panel (LSMS-ISA). Sous R, le groupe a calculé les indices FGT et Watts et estimé leur précision avec le package `survey`, en tenant compte de la stratification et des pondérations dans l’analyse. [Lire le rapport](Pauvrete_monetaire_Nigeria_2010_2019.pdf)
-
-### Croissance économique et pays voisins
-
-**La croissance d’un pays est-elle liée à celle de ses voisins ?** À partir des données WDI et CEPII GeoDist, le groupe a construit un indicateur de croissance des pays voisins et estimé cette relation sur un échantillon de 131 pays, pour la période 1995-2024. Le rapport présente les spécifications économétriques et les tests de robustesse. [Lire le rapport](Croissance_economique_et_pays_voisins_1995_2024.pdf)
-
-### Inégalités sociales au Sénégal et en Côte d’Ivoire
-
-**Comment les inégalités se manifestent-elles dans l’emploi, l’éducation et l’accès aux services publics ?** Le rapport compare les deux pays et met en regard les écarts de genre, la précarité du travail et les disparités territoriales. [Lire le rapport](Inegalites_sociales_Senegal_Cote_Ivoire.pdf)
-
-## Autres rapports
-
-| Projet | Question ou méthode | PDF |
+| Enseignement | Travail et démarche | Documents |
 | --- | --- | --- |
-| Économie de la famille et pauvreté au Nigeria | Sensibilité de la mesure de la pauvreté au choix de l’échelle d’équivalence et à la composition des ménages, sous R | [Rapport](Economie_familiale_et_pauvrete_Nigeria_2010_2019.pdf) |
-| Dynamique démographique du Kenya | Évolution de la fécondité et de la mortalité à partir des Enquêtes démographiques et de santé et des projections des Nations unies | [Rapport](Dynamique_demographique_Kenya_1950_2100.pdf) |
-| Simulation macroéconomique de la France | Analyse conjoncturelle et simulation d’un choc d’investissement public avec un modèle keynésien en économie ouverte | [Rapport](Simulation_macroeconomique_France_2024.pdf) |
+| **Évaluation de la pauvreté** | **Pauvreté monétaire au Nigeria (2010-2019).** Analyse de quatre vagues du GHS-Panel sous R, avec indices FGT et Watts, profils de pauvreté et prise en compte des pondérations d’enquête. | [Rapport](Pauvrete_monetaire_Nigeria_2010_2019.pdf) · [Script R reconstruit](code/pauvrete-nigeria.R) |
+| **Économétrie de la croissance** | **Croissance économique et pays voisins (1995-2024).** Construction d’un indicateur de croissance des pays limitrophes à partir des données WDI et CEPII, puis estimations et tests de robustesse sur 131 pays. | [Rapport](Croissance_economique_et_pays_voisins_1995_2024.pdf) · [Script R reconstruit](code/croissance-pays-voisins.R) |
+| **Conjoncture et prévision macroéconomiques** | **France 2024.** Diagnostic conjoncturel et simulation d’un choc d’investissement public à l’aide d’un modèle keynésien en économie ouverte. | [Rapport](Simulation_macroeconomique_France_2024.pdf) |
+| **Économie de la famille** | **Économie de la famille et pauvreté au Nigeria.** Analyse sous R de la composition des ménages et de la sensibilité de la mesure de la pauvreté au choix de l’échelle d’équivalence. | [Rapport](Economie_familiale_et_pauvrete_Nigeria_2010_2019.pdf) |
+| **Démographie** | **Dynamique démographique du Kenya.** Étude de la fécondité et de la mortalité à partir des enquêtes démographiques et de santé, des estimations et des projections des Nations unies. | [Rapport](Dynamique_demographique_Kenya_1950_2100.pdf) |
+| **Sociologie** | **Inégalités sociales au Sénégal et en Côte d’Ivoire.** Comparaison de l’emploi, de l’éducation, des inégalités de genre et de l’accès aux services publics. | [Rapport](Inegalites_sociales_Senegal_Cote_Ivoire.pdf) |
+| **Ethnologie** | **Fiche de lecture de _La production des Grands hommes_, de Maurice Godelier.** Analyse du pouvoir, des hiérarchies et des rapports de genre chez les Baruya de Nouvelle-Guinée. | [Fiche de lecture](Ethnologie_Godelier_La_production_des_grands_hommes.pdf) |
 
-Ces six rapports sont des travaux collectifs réalisés au CERDI en 2025-2026. La page de garde de chaque PDF indique les coauteurs.
+Les coauteurs sont indiqués sur la page de garde de chaque document.
 
-## Méthodes et expérience
+## Ce que ces premiers travaux m’ont appris
 
-- **Analyse de données** : enquêtes auprès des ménages sous R, économétrie appliquée sous Stata et EViews, préparation et harmonisation de bases.
-- **Suivi et rédaction** : suivi d’activités, préparation de comptes rendus et de supports de suivi au sein de l’association MOSAÏC.
-- **Restitution** : rédaction de rapports et présentation de résultats, tutorat universitaire en mathématiques et statistiques à l’Université Clermont Auvergne.
+Ces projets ont été mes premières expériences d’analyse appliquée en groupe. J’y ai appris à passer d’une question de recherche à des indicateurs, à interpréter des résultats et à en discuter les limites. Depuis, j’accorde davantage d’attention à la traçabilité des données, à la justification des choix de méthode et à la reproductibilité du code. J’approfondis ces compétences pour des missions d’études, d’analyse de projets et d’évaluation de programmes.
 
+## Code et fichiers de travail
 
-## Code et reproduction
-
-Le [guide d’exécution](code/README.md) décrit les données d’entrée, les dépendances et les commandes R. Deux analyses sont accompagnées d’un script reconstruit à partir du rapport : [pauvreté monétaire au Nigeria](code/pauvrete-nigeria.R) et [croissance économique et pays voisins](code/croissance-pays-voisins.R).
+Le [guide d’exécution](code/README.md) présente les deux scripts reconstruits à partir des rapports, leurs dépendances et les données nécessaires. Les scripts et fichiers de travail d’origine pourront compléter cette collection après vérification des étapes de traitement et des conditions de partage des données.

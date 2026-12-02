@@ -31,3 +31,8 @@ Ces six rapports sont des travaux collectifs réalisés au CERDI en 2025-2026. L
 - **Analyse de données** : enquêtes auprès des ménages sous R, économétrie appliquée sous Stata et EViews, préparation et harmonisation de bases.
 - **Suivi et rédaction** : suivi d’activités, préparation de comptes rendus et de supports de suivi au sein de l’association MOSAÏC.
 - **Restitution** : rédaction de rapports et présentation de résultats, tutorat universitaire en mathématiques et statistiques à l’Université Clermont Auvergne.
+
+
+## Code et reproduction
+
+Le [guide d’exécution](code/README.md) décrit les données d’entrée, les dépendances et les commandes R. Deux analyses sont accompagnées d’un script reconstruit à partir du rapport : [pauvreté monétaire au Nigeria](code/pauvrete-nigeria.R) et [croissance économique et pays voisins](code/croissance-pays-voisins.R).
